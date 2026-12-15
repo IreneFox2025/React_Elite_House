@@ -1,25 +1,41 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from "react";
+import Header from "./components/Header/Header";
+import Main from "./components/Main/Main";
+import Footer from "./components/Footer/Footer";
+import "./App.css";
+import ru from "../src/locales/ru";
+import en from "./locales/en";
 
-function App() {
+const App = () => {
+  const [theme, setTheme] = useState("light");
+  const [language, setLanguage] = useState("ru");
+
+  const toggleTheme = () => {
+    setTheme((prev) => (prev === "light" ? "dark" : "light"));
+  };
+
+  const translations = language === "ru" ? ru : en;
+
+  const toggleLanguage = () => {
+    setLanguage((prev) => (prev === "ru" ? "en" : "ru"));
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <div className={theme === "light" ? "light" : "dark"}>
+        <Header
+          theme={theme}
+          toggleTheme={toggleTheme}
+          setLanguage={setLanguage}
+          language={language}
+          toggleLanguage={toggleLanguage}
+          translations={translations}
+        />
+        <Main translations={translations} theme={theme}/>
+        <Footer translations={translations} />
+      </div>
     </div>
   );
-}
+};
 
 export default App;

@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+#container_about_us {
+    display: flex;
+    width: 75%;
+    justify-content: space-between;
+    margin: 5% 10% 5%;
+}
+
+
+
+#text {
+    display: flex;
+    flex-direction: column;
+    width: 41%;
+    justify-content: space-between;
+}
+
+#achives_wrapper {
+    display: flex;
+    width: 40%;
+    justify-content: space-between;
+}
+
+#pictures_wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+#small_text_wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+#micro_wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+h2,
+h6,
+p,
+.text_content {
+    font-family: Montserrat;
+}
+
+h2 {
+    font-size: 60px;
+    font-weight: 800;
+}
+
+h6 {
+    font-size: 50px;
+    font-weight: 700;
+}
+
+p {
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.text_content {
+    font-size: 18px;
+    font-weight: 400;
+}

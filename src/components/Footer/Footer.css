@@ -1,0 +1,78 @@
+#footer_bg {
+  width: 100%;
+  background: #262626;
+}
+
+#container_footer {
+  width: 80%;
+  margin: 0 10% auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr 1fr;
+  
+  padding: 70px 0 5%;
+}
+
+.footer_link {
+  text-decoration: none;
+  font-family: Montserrat;
+  font-size: 14px;
+  font-weight: 400;
+  color: white;
+  line-height: 3;
+}
+
+#footer_contacts_wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "address phone"
+    "socials email";
+  column-gap: 50px;
+  row-gap: 60px;
+
+  
+}
+
+.footer_text {
+  font-family: Montserrat;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-self: start;
+}
+
+#adress {
+  width: 58%;
+  grid-area: address;
+}
+
+#footer_phone {
+  grid-area: phone;
+}
+
+#footer_icons_wrapper {
+  grid-area: socials;
+  display: flex;
+  gap: 10px;
+}
+
+#footer_email {
+  grid-area: email;
+}
+
+#footer_phone a,
+#footer_email a {
+  line-height: 2;
+
+}
+
+#logo_footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+   align-items: flex-end;
+}
