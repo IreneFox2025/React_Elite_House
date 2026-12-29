@@ -7,6 +7,13 @@ const ru = {
   contacts: "Контакты",
   application: "Оставить заявку",
 
+  // popup
+  popupTitle: "Оставьте заявку обратной связи",
+  popupName: "Имя",
+  popupEmail: "Электронная почта",
+  popupPhone: "Номер телефона",
+  popupSend: "Отправить",
+
   // About us section
   aboutTitle: "О нас",
   aboutDescription1:
@@ -49,9 +56,15 @@ mediaText: "Сайт рыбатекст поможет дизайнеру, ве�
 // offices
 officesTitle: "Наши офисы",
 officeAddress: "Адрес:",
-officeAddressValue: "г. Бишкек, ул. Абдрахманова, 170/1, бизнес-центр «Ордо», 7 этаж",
+
+officeAddressValue1: "г. Бишкек, ул. Вишнёвая, 15, бизнес-центр «Ордо», 2 этаж",
+officeAddressValue2: "г. Бишкек, ул. Арбузная, 42, бизнес-центр «Ала-Тоо», 3 этаж",
+officeAddressValue3: "г. Бишкек, ул. Яблоневая, 8, бизнес-центр «Сити», 5 этаж",
+officeAddressValue4: "г. Бишкек, ул. Персиковая, 27, бизнес-центр «Плаза», 1 этаж",
+
 officePhone: "Телефон:",
 officePhoneValue: "0 (555) 555 - 555  0 (312) 463 - 434",
+
 officeSchedule: "График работы:",
 officeScheduleValue: "с 9:00 до 20:00",
 

@@ -1,0 +1,94 @@
+body.modal-open {
+  overflow: hidden;
+}
+
+.modal_overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal_content {
+  background-color: var(--page-bg);
+  position: relative;
+  width: 500px;
+  padding: 40px;
+  border-radius: 10px;
+  outline: none;
+}
+
+.modal_close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  color: var(--text-color);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.modal_close:hover{
+   transform: scale(1.2);
+}
+
+.popup_inp_wrapper {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  
+}
+
+#popup_title {
+  color: var(--text-color);
+  font-size: 30px;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.popup_input {
+  border: none;
+  border-bottom: 2px solid black;
+  outline: none;
+  padding: 10px 0;
+  font-size: 20px;
+  color: var(--text-color);
+  background-color: var(--page-bg);
+}
+
+.popup_input:autofill {
+  background-color: var(--page-bg);
+  color: var(--text-color);
+}
+
+.popup_input:-webkit-autofill,
+.popup_input:-webkit-autofill:hover,
+.popup_input:-webkit-autofill:focus,
+.popup_input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px var(--page-bg) inset;
+  -webkit-text-fill-color: var(--text-color);
+  caret-color: var(--text-color);
+}
+
+#send_btn_popup {
+  width: 190px;
+  height: 42px;
+  background-color: #ed6b06;
+  border: #ed6b06;
+  border-radius: 5px;
+  margin-top: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  transition: transform 0.2s ease;
+}
+
+#send_btn_popup:hover{
+    transform: scale(1.2);
+}

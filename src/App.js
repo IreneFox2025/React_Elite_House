@@ -5,10 +5,15 @@ import Footer from "./components/Footer/Footer";
 import "./App.css";
 import ru from "../src/locales/ru";
 import en from "./locales/en";
+import ModalWindow from "./components/ModalWindow/ModalWindow";
 
 const App = () => {
   const [theme, setTheme] = useState("light");
   const [language, setLanguage] = useState("ru");
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
+  const openModal = () => setIsModalOpen(true);
+  const closeModal = () => setIsModalOpen(false);
 
   const toggleTheme = () => {
     setTheme((prev) => (prev === "light" ? "dark" : "light"));
@@ -30,9 +35,16 @@ const App = () => {
           language={language}
           toggleLanguage={toggleLanguage}
           translations={translations}
+          openModal={openModal}
         />
-        <Main translations={translations} theme={theme}/>
+        <Main translations={translations} theme={theme} />
         <Footer translations={translations} />
+        <ModalWindow
+          isModalOpen={isModalOpen}
+          closeModal={closeModal}
+          translations={translations}
+          theme={theme}
+        />
       </div>
     </div>
   );

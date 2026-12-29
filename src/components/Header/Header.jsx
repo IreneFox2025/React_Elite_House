@@ -19,6 +19,7 @@ const Header = ({
   toggleLanguage,
   translations,
   setLanguage,
+  openModal,
 }) => {
   return (
     <header>
@@ -84,7 +85,7 @@ const Header = ({
             </button>
           </div>
         </div>
-        <button className={`order_btn ${language === "en" ? "english" : ""}`}>
+        <button onClick={openModal} className={`order_btn ${language === "en" ? "english" : ""}`}>
           <span className="lines">
             <span className="line"></span>
             <span className="line"></span>

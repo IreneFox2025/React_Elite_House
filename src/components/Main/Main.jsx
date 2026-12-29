@@ -14,7 +14,7 @@ const Main = ({ translations, theme }) => {
       <Objects translations={translations} theme={theme} />
       <Promos translations={translations} />
       <Media translations={translations} />
-      <Our_offices translations={translations} />
+      <Our_offices translations={translations} theme={theme}/>
       <Our_partners translations={translations} />
     </main>
   );
