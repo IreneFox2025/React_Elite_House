@@ -10,45 +10,5 @@
 }
 
 
-#office_card_wrapper {
-    display: flex;
-    flex-direction: column;
-    width: 245px;
-    height: 350px;
-    background: #757575;
-    border-radius: 5px;
-    
-        
-}
 
-.office_adress,
-.office_phones {
-    font-family: Montserrat;
-    color: white;
-    font-size: 12px;
-    font-weight: 400;
-    line-height: 1.8;
-    
-}
-
-.office_adress{
-    margin: 20px 10px 5px;
-}
-
-
-#offices_card__divider {
-    border-bottom: 1px solid #959595;
-    width: 219px;
-    margin: 5px 0 5px;
-}
-
-#office_contacts {
-    display: flex;
-    gap: 5px;
-}
-
-.office_phones {
-    width: 42%;
-    margin: 5px 10px;
-}
 

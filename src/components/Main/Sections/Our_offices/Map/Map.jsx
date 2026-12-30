@@ -1,10 +1,13 @@
-import "./Map.css";
+
 import "leaflet/dist/leaflet.css";
+import "./Map.css";
+
 import { MapContainer, TileLayer, Marker, Popup } from "react-leaflet";
 import API_maps_CARTO from "../../../../../assets/API/api";
+
 import L from "leaflet";
 import map_marker from "../../../../../assets/images/map_lamdmark.png";
-import offices  from "../offices";
+import offices from "../offices";
 
 const Map = ({ translations, theme, onOfficeSelect }) => {
   const position = [42.87980170608824, 74.61613693700073];
@@ -33,13 +36,36 @@ const Map = ({ translations, theme, onOfficeSelect }) => {
       />
 
       {offices.map((office) => (
-        <Marker key={office.id} position={office.position} icon={customIcon} eventHandlers={{
-            click: () => onOfficeSelect(office),
-          }}>
-            <Popup>
-      {translations[office.addressKey]}
-    </Popup>
-          </Marker>
+        <Marker key={office.id} position={office.position} icon={customIcon}>
+          <Popup>
+            <div id="office_card_wrapper">
+              <>
+                <img
+                  src={office.photo}
+                  alt="Office"
+                  className="office_card_photo"
+                />
+                <p className="office_adress">
+                  {translations.officeAddress} {translations[office.addressKey]}
+                </p>
+
+                <div id="offices_card__divider"></div>
+
+                <div id="office_contacts">
+                  <p className="office_phones">
+                    {translations.officePhone}
+                    {translations.officePhoneValue}
+                  </p>
+
+                  <p className="office_phones">
+                    {translations.officeSchedule}{" "}
+                    {translations.officeScheduleValue}
+                  </p>
+                </div>
+              </>
+            </div>
+          </Popup>
+        </Marker>
       ))}
     </MapContainer>
   );
