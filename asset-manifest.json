@@ -1,9 +1,8 @@
 {
   "files": {
-    "main.css": "/React_Elite_House/static/css/main.d2f73fd8.css",
-    "main.js": "/React_Elite_House/static/js/main.5dc06d39.js",
+    "main.css": "/React_Elite_House/static/css/main.c025a07d.css",
+    "main.js": "/React_Elite_House/static/js/main.4e182ae8.js",
     "static/media/bg.jpg": "/React_Elite_House/static/media/bg.b924d3b93071307b5170.jpg",
-    "static/media/map.png": "/React_Elite_House/static/media/map.8166f863fc6fcaaa7834.png",
     "static/media/render_3.png": "/React_Elite_House/static/media/render_3.84dbd56aacf2b21071c8.png",
     "static/media/promo_banner.jpg": "/React_Elite_House/static/media/promo_banner.d8d46fc9b813cc59201c.jpg",
     "static/media/render_1.png": "/React_Elite_House/static/media/render_1.e8e0a0dfcadbe0fbec00.png",
@@ -12,15 +11,15 @@
     "static/media/render_4.png": "/React_Elite_House/static/media/render_4.b2ad1a088b712b367a20.png",
     "static/media/render_2.png": "/React_Elite_House/static/media/render_2.8f6f7a295609024ef0cc.png",
     "static/media/media_2.jpg": "/React_Elite_House/static/media/media_2.8af35a72aedcff03b180.jpg",
-    "static/media/map_photo.jpg": "/React_Elite_House/static/media/map_photo.2abde978913066a5ab2c.jpg",
+    "static/media/office_card_photo.jpg": "/React_Elite_House/static/media/office_card_photo.2abde978913066a5ab2c.jpg",
     "static/media/media_3.jpg": "/React_Elite_House/static/media/media_3.5495477854168ac16581.jpg",
     "static/media/media_1.jpg": "/React_Elite_House/static/media/media_1.5ea1eb74db50a3c44e6c.jpg",
     "index.html": "/React_Elite_House/index.html",
-    "main.d2f73fd8.css.map": "/React_Elite_House/static/css/main.d2f73fd8.css.map",
-    "main.5dc06d39.js.map": "/React_Elite_House/static/js/main.5dc06d39.js.map"
+    "main.c025a07d.css.map": "/React_Elite_House/static/css/main.c025a07d.css.map",
+    "main.4e182ae8.js.map": "/React_Elite_House/static/js/main.4e182ae8.js.map"
   },
   "entrypoints": [
-    "static/css/main.d2f73fd8.css",
-    "static/js/main.5dc06d39.js"
+    "static/css/main.c025a07d.css",
+    "static/js/main.4e182ae8.js"
   ]
 }
